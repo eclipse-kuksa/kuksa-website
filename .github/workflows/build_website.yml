@@ -16,7 +16,7 @@ jobs:
           submodules: true
       - name: Install hugo
         env:
-          HUGO_VER : 0.123.7
+          HUGO_VER : 0.155.2
         run: |
           curl -LO https://github.com/gohugoio/hugo/releases/download/v${HUGO_VER}/hugo_${HUGO_VER}_linux-amd64.deb
           sudo dpkg -i hugo_${HUGO_VER}_linux-amd64.deb

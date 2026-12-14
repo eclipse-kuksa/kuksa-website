@@ -11,7 +11,8 @@ defaultContentLanguage = "en"
 googleAnalytics = ""
 
 # Define the number of posts per page
-paginate = 10
+[pagination]
+  pagerSize = 10
 # Adding this COMMENT for testing
 # Adding this COMMENT2 for testing
 
@@ -84,7 +85,7 @@ paginate = 10
 
     #about_us = "Doing the plumbing for the Software Defined Vehicle"
 
-    copyright = "Copyright © 2018-2022 The Eclipse Foundation. All Rights Reserved."
+    copyright = "Copyright © 2018-2026 The Eclipse Foundation. All Rights Reserved."
 
     # Format dates with Go's time formatting
     date_format = "January 2, 2006"
