@@ -1,11 +1,11 @@
 ---
 title: "Talks and Videos"
-date: 2022-08-12T09:46:31+02:00
+date: 2026-12-16T09:46:31+02:00
 draft: false
 ---
 
 # Videos & Demos
-
+- 12/2026 [Latest updates on Kuksa Databroker](https://www.youtube.com/watch?v=FfIvSq9VxW8&list=PLPHiolw5Vt28&index=9) by Benjamin Lippelt, ETAS at SDV Community Days 2026 at Accenture Munich
 - 07/2023 [Evolving VSS Usage in AGL](https://www.youtube.com/watch?v=YL3pYKsNzZQ) by Scott Murray, Konsulko Group at AGL All Member Meeting
 - 03/2023 [Vehicle Signaling Specification and KUKSA.val in AGL](https://www.youtube.com/watch?v=RhSocQDu_DY) by Scott Murray, Konsulko Group at AGL All Member Meeting
 - 03/2023 [Introduction to COVESA Vehicle Signal Specification (VSS)](https://www.youtube.com/watch?v=aZImZiq0mgw) by Erik Jaegervall, Bosch at VSS introduction session of COVESA
