@@ -18,7 +18,7 @@
 
 <meta name="description" content="Eclipse KUKSA community website">
 
-<meta name="generator" content="Hugo 0.123.7">
+<meta name="generator" content="Hugo 0.155.2">
 
 
 <link href='//fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,500,700,800' rel='stylesheet' type='text/css'>
@@ -36,7 +36,7 @@
 
 
 
-<link href="/kuksa-website/css/custom.css?1733861588" rel="stylesheet">
+<link href="/kuksa-website/css/custom.css?1797410806" rel="stylesheet">
 
 
 
@@ -395,10 +395,28 @@
                             
                             </p>
                             
-                            <p class="intro">The APPSTACLE project members and Eclipse Kuksa developers released Eclipse Kuksa 0.1.0 officially on 30.09.2019.
-Within this release you can find the following:
-In-Vehicle In-Vehicle software runs on a target device such as the Raspberry Pi.
-agl-kuksa - Scripts to automate the AGL build system with the meta-kuksa layers. kuksa-hawkbit - Barebone API for connecting to Eclipse Hawkbit. The kuksa-appmanager (see below) should though be the prior choice to interact with Eclipse HawkBit.</p>
+                            <p class="intro"><p>The APPSTACLE project members and Eclipse Kuksa developers released <strong><a href="https://projects.eclipse.org/projects/iot.kuksa/releases/0.1.0">Eclipse Kuksa 0.1.0</a></strong> officially on 30.09.2019.</p>
+<!-- raw HTML omitted -->
+<p>Within this release you can find the following:</p>
+<h1 id="in-vehicle">In-Vehicle</h1>
+<p>In-Vehicle software runs on a target device such as the Raspberry Pi.</p>
+<ul>
+<li>agl-kuksa - Scripts to automate the AGL build system with the meta-kuksa layers.</li>
+<li>kuksa-hawkbit - Barebone API for connecting to Eclipse Hawkbit. The kuksa-appmanager (see below) should though be the prior choice to interact with Eclipse HawkBit.</li>
+<li>w3c-visserver-api - W3C Vehicle Information Specification API.</li>
+<li>elm327-visdatafeeder - ELM 327 app that reads OBDII data from the vehicle and feeds data to the w3c-visserver.</li>
+<li>direct-access-api - Enables sending CAN messages from the cloud to a vehicle using web sockets.</li>
+<li>kuksa-appmanager - Hawkbit appmanager which deploys in-vehicle apps as docker containers and more.</li>
+<li>app-ids - A proof-of-concept implementation of a modular Intrusion Detection System (IDS), whose architecture enables a distributed deployment of modules.</li>
+<li>FOTA-raspberrypi - The FOTA scripts are used by the kuksa-appmanager to flash firmware images to the Raspberry Pi.</li>
+<li>netIDS - A network intrusion detection implementation that scans a CAN bus and tries to detect anomalies.</li>
+<li>datalogger-http - Example app that sends data from the vehicle to an Eclipse Hono instance with http.</li>
+<li>datalogger-mqtt - Example app that sends data from the vehicle to an Eclipse Hono instance with mqtt.</li>
+<li>remoteAccess - Example app that subscribes to control topic with Hono and receives commands sent.</li>
+<li>email-notifier - Example app that talks to an email-server and sends e-mails to the configured email address. Used at the moment only for internal demos.</li>
+</ul>
+<h1 id="cloud">Cloud</h1>
+<p>The Eclipse Kuksa Cloud forms the counterpart to the in-Vehicle projects. For the Eclipse Kuksa 0.1.0 release, deployment scripts and an Appstore are provided.</p></p>
                             <p class="read-more">
                               <a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2019/11/01/2019-11-01-release010/" class="btn btn-template-main">Continue reading</a>
                             </p>
@@ -460,8 +478,10 @@ agl-kuksa - Scripts to automate the AGL build system with the meta-kuksa layers.
                             
                             </p>
                             
-                            <p class="intro">taskit GmbH has developed a Car2X Gateway, which enables standardized, secure access to the cloud for in-car software. It comes pre-installed with Automotive Grade Linux (AGL) and Eclipse Kuksa and supports multiple interfaces such as CAN bus and Automotive Ethernet.
-The Gateway was created as a part of the APPSTACLE project. This project is creating an open de facto standard and an open-source implementation of a complete technology stack for connected car scenarios as well as an associated ecosystem of libraries, tools, business models, services and support - hosted by the Eclipse Foundation as the Eclipse Kuksa project.</p>
+                            <p class="intro"><p><strong>taskit GmbH</strong> has developed a Car2X Gateway, which enables standardized, secure access to the cloud for in-car software. It comes pre-installed with Automotive Grade Linux (AGL) and Eclipse Kuksa and supports multiple interfaces such as CAN bus and Automotive Ethernet.</p>
+<!-- raw HTML omitted -->
+<p>The Gateway was created as a part of the APPSTACLE project. This project is creating an open de facto standard and an open-source implementation of a complete technology stack for connected car scenarios as well as an associated ecosystem of libraries, tools, business models, services and support - hosted by the Eclipse Foundation as the Eclipse Kuksa project. The development of connected cars is promoted by the provision of relevant components, e.g. for the decentralized management of automotive data as well as various innovative features such as OTA (Over-the-Air) ECU upgrades.
+The automotive (in-car) system is a system of interface definitions (APIs), software libraries, communication stacks, and development tools, that allow automotive ECUs to securely connect to an IoT platform via a communication gateway. The API is designed to allow installation and maintenance of applications over the air (OTA) via standard interfaces, taking into account requirements of safety-critical components such as authentication and data security. In this context, taskit GmbH has developed a Car2X Gateway, which enables standardized access to the cloud for in-car software. This gateway supports comprehensive data exchange with other internal systems or ECUs and allows for cross-controller connectivity with the “outside world”. Flexibility is provided by enabling multiple interfaces such as CAN bus and Automotive Ethernet. The gateway was developed with the goal to foster wide adoption of open standards in both legacy and new systems. Therefore, by default, it comes with preinstalled Automotive Grade Linux (AGL) and implementation of Eclipse Kuksa.</p></p>
                             <p class="read-more">
                               <a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2019/10/28/2019-10-28-taskit/" class="btn btn-template-main">Continue reading</a>
                             </p>
@@ -523,7 +543,8 @@ The Gateway was created as a part of the APPSTACLE project. This project is crea
                             
                             </p>
                             
-                            <p class="intro">The APPSTACLE project members and Eclipse Kuksa developers met in mid September 2019 to work on common challenges, release planning, documentation, and specifically technologies around the Eclipse Kuksa Appstore. Many issues could be resolved and the path to Eclipse Kuksa 0.1.0 looks promising!</p>
+                            <p class="intro"><p>The APPSTACLE project members and Eclipse Kuksa developers met in mid September 2019 to work on common challenges, release planning, documentation, and specifically technologies around the Eclipse Kuksa Appstore.
+Many issues could be resolved and the path to Eclipse Kuksa 0.1.0 looks promising!</p></p>
                             <p class="read-more">
                               <a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2019/09/19/2019-09-19-netas/" class="btn btn-template-main">Continue reading</a>
                             </p>
@@ -585,8 +606,15 @@ The Gateway was created as a part of the APPSTACLE project. This project is crea
                             
                             </p>
                             
-                            <p class="intro">On regular basis, Dortmund University of Applied Sciences and Arts (Germany) organizes a one week summer school for students with various streams to choose from. As part of the automotive stream, Eclipse Kuksa technologies have been presented and students could get their hands on
-the Eclipse Kuksa OBD dongle used in a real car scenario applications installed via the Appstore the Eclipse Kuksa Rover running AGL or Raspbian with the Eclipse Kuksa in-vehicle layers the new Eclipse Kuksa IDE for a simplified deployment of applications and cloud services and more&hellip; </p>
+                            <p class="intro"><p>On regular basis, Dortmund University of Applied Sciences and Arts (Germany) organizes a one week summer school for students with various streams to choose from.
+As part of the automotive stream, Eclipse Kuksa technologies have been presented and students could get their hands on</p>
+<ul>
+<li>the Eclipse Kuksa OBD dongle used in a real car scenario</li>
+<li>applications installed via the Appstore</li>
+<li>the Eclipse Kuksa Rover running AGL or Raspbian with the Eclipse Kuksa in-vehicle layers</li>
+<li>the new Eclipse Kuksa IDE for a simplified deployment of applications and cloud services</li>
+<li>and more&hellip;</li>
+</ul></p>
                             <p class="read-more">
                               <a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2019/07/05/2019-07-05-summerschool/" class="btn btn-template-main">Continue reading</a>
                             </p>
@@ -754,7 +782,7 @@ the Eclipse Kuksa OBD dongle used in a real car scenario applications installed 
     <div class="container">
         <div class="col-md-12">
             
-            <p class="pull-left">Copyright © 2018-2022 The Eclipse Foundation. All Rights Reserved.</p>
+            <p class="pull-left">Copyright © 2018-2026 The Eclipse Foundation. All Rights Reserved.</p>
             
             <p class="pull-right">
               Template by <a href="https://bootstrapious.com/universal-business-e-commerce-template">Bootstrapious</a>.

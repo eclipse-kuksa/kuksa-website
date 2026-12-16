@@ -4,7 +4,7 @@
     <title>DBC on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/dbc/</link>
     <description>Recent content in DBC on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 18 Aug 2020 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/dbc/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2020/08/18/2020-08-18-dbc/</link>
       <pubDate>Tue, 18 Aug 2020 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2020/08/18/2020-08-18-dbc/</guid>
-      <description>Eclipse Kuksa.val DBC Feeder Demo [Video] This demo showcases the features of the kuksa.val (https://github.com/eclipse/kuksa.val) server.&#xA;While the automotive world is full of standards, there are not a lot of useful standards for an I(o)T world. Useful here means&#xA;Standardize on semantics, not technology only Usable across vendors, by anyone (car manufacturers, suppiers, aftermarket, third parties) Building on, or interacting with, common IT technologies One of the more useful approaches in this context is the Genivi Vehicle signal specification (VSS) (https://github.</description>
+      <description>&lt;h1 id=&#34;eclipse-kuksaval-dbc-feeder-demo-video&#34;&gt;Eclipse Kuksa.val DBC Feeder Demo [Video]&lt;/h1&gt;&#xA;&lt;p&gt;This demo showcases the features of the kuksa.val (&lt;a href=&#34;https://github.com/eclipse/kuksa.val&#34;&gt;https://github.com/eclipse/kuksa.val&lt;/a&gt;) server.&lt;/p&gt;&#xA;&lt;p&gt;While the automotive world is full of standards, there are not a lot of &lt;em&gt;useful&lt;/em&gt; standards for an I(o)T world. Useful here means&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Standardize on semantics, not technology only&lt;/li&gt;&#xA;&lt;li&gt;Usable across vendors, by anyone (car manufacturers, suppiers, aftermarket, third parties)&lt;/li&gt;&#xA;&lt;li&gt;Building on, or interacting with, common IT technologies&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;One of the more useful approaches in this context is the Genivi Vehicle signal specification (VSS) (&lt;a href=&#34;https://github.com/GENIVI/vehicle_signal_specification&#34;&gt;https://github.com/GENIVI/vehicle_signal_specification&lt;/a&gt; ) . It is a joint effort by different industry players, to provide a useful, generic high-level abstraction of data in a vehicle. The kuksa.val server provides such a VSS data strucuture. To access VSS data, kuksa.val understands a websocket protocol, designed for VSS by the W3C Automotive working group (&lt;a href=&#34;https://www.w3.org/auto/wg/&#34;&gt;https://www.w3.org/auto/wg/&lt;/a&gt;) .&#xA;Such nice abstract data models and modern protocols are not worth much if you can not connect them to the automotive world. Therefore, the demo showcases, how you can gather data directly from a CAN bus (&lt;a href=&#34;https://en.wikipedia.org/wiki/CAN_bus&#34;&gt;https://en.wikipedia.org/wiki/CAN_bus&lt;/a&gt;) and map it to the VSS data structure using a so-called DBC file, which is an old automotive de-facto standard that describes the structure of CAN messages (&lt;a href=&#34;http://socialledge.com/sjsu/index.php/DBC_Format)&#34;&gt;http://socialledge.com/sjsu/index.php/DBC_Format)&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

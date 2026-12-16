@@ -18,7 +18,7 @@
 
 <meta name="description" content="Eclipse KUKSA community website">
 
-<meta name="generator" content="Hugo 0.123.7">
+<meta name="generator" content="Hugo 0.155.2">
 
 
 <link href='//fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,500,700,800' rel='stylesheet' type='text/css'>
@@ -36,7 +36,7 @@
 
 
 
-<link href="/kuksa-website/css/custom.css?1733861589" rel="stylesheet">
+<link href="/kuksa-website/css/custom.css?1797410806" rel="stylesheet">
 
 
 
@@ -374,10 +374,28 @@
                                         
                                     </div>
                                     
-                                    <p class="intro">The APPSTACLE project members and Eclipse Kuksa developers released Eclipse Kuksa 0.1.0 officially on 30.09.2019.
-Within this release you can find the following:
-In-Vehicle In-Vehicle software runs on a target device such as the Raspberry Pi.
-agl-kuksa - Scripts to automate the AGL build system with the meta-kuksa layers. kuksa-hawkbit - Barebone API for connecting to Eclipse Hawkbit. The kuksa-appmanager (see below) should though be the prior choice to interact with Eclipse HawkBit.</p>
+                                    <p class="intro"><p>The APPSTACLE project members and Eclipse Kuksa developers released <strong><a href="https://projects.eclipse.org/projects/iot.kuksa/releases/0.1.0">Eclipse Kuksa 0.1.0</a></strong> officially on 30.09.2019.</p>
+<!-- raw HTML omitted -->
+<p>Within this release you can find the following:</p>
+<h1 id="in-vehicle">In-Vehicle</h1>
+<p>In-Vehicle software runs on a target device such as the Raspberry Pi.</p>
+<ul>
+<li>agl-kuksa - Scripts to automate the AGL build system with the meta-kuksa layers.</li>
+<li>kuksa-hawkbit - Barebone API for connecting to Eclipse Hawkbit. The kuksa-appmanager (see below) should though be the prior choice to interact with Eclipse HawkBit.</li>
+<li>w3c-visserver-api - W3C Vehicle Information Specification API.</li>
+<li>elm327-visdatafeeder - ELM 327 app that reads OBDII data from the vehicle and feeds data to the w3c-visserver.</li>
+<li>direct-access-api - Enables sending CAN messages from the cloud to a vehicle using web sockets.</li>
+<li>kuksa-appmanager - Hawkbit appmanager which deploys in-vehicle apps as docker containers and more.</li>
+<li>app-ids - A proof-of-concept implementation of a modular Intrusion Detection System (IDS), whose architecture enables a distributed deployment of modules.</li>
+<li>FOTA-raspberrypi - The FOTA scripts are used by the kuksa-appmanager to flash firmware images to the Raspberry Pi.</li>
+<li>netIDS - A network intrusion detection implementation that scans a CAN bus and tries to detect anomalies.</li>
+<li>datalogger-http - Example app that sends data from the vehicle to an Eclipse Hono instance with http.</li>
+<li>datalogger-mqtt - Example app that sends data from the vehicle to an Eclipse Hono instance with mqtt.</li>
+<li>remoteAccess - Example app that subscribes to control topic with Hono and receives commands sent.</li>
+<li>email-notifier - Example app that talks to an email-server and sends e-mails to the configured email address. Used at the moment only for internal demos.</li>
+</ul>
+<h1 id="cloud">Cloud</h1>
+<p>The Eclipse Kuksa Cloud forms the counterpart to the in-Vehicle projects. For the Eclipse Kuksa 0.1.0 release, deployment scripts and an Appstore are provided.</p></p>
                                     <p class="read-more"><a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2019/11/01/2019-11-01-release010/" class="btn btn-template-main">Continue reading</a>
                                     </p>
                                     
@@ -654,7 +672,7 @@ agl-kuksa - Scripts to automate the AGL build system with the meta-kuksa layers.
     <div class="container">
         <div class="col-md-12">
             
-            <p class="pull-left">Copyright © 2018-2022 The Eclipse Foundation. All Rights Reserved.</p>
+            <p class="pull-left">Copyright © 2018-2026 The Eclipse Foundation. All Rights Reserved.</p>
             
             <p class="pull-right">
               Template by <a href="https://bootstrapious.com/universal-business-e-commerce-template">Bootstrapious</a>.

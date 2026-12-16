@@ -18,7 +18,7 @@
 
 <meta name="description" content="Eclipse KUKSA community website">
 
-<meta name="generator" content="Hugo 0.123.7">
+<meta name="generator" content="Hugo 0.155.2">
 
 
 <link href='//fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,500,700,800' rel='stylesheet' type='text/css'>
@@ -36,7 +36,7 @@
 
 
 
-<link href="/kuksa-website/css/custom.css?1733861589" rel="stylesheet">
+<link href="/kuksa-website/css/custom.css?1797410806" rel="stylesheet">
 
 
 
@@ -80,6 +80,7 @@
   <body>
 
     <div id="all">
+
         
 
 
@@ -247,15 +248,17 @@
 
 
         <div id="content">
-            
-
             <div class="container">
 
                 <div class="row">
 
-                    <div class="col-md-12">
+                    
 
-                        <div>
+                    <div class="col-md-9" id="blog-post">
+
+                        
+
+                        <div id="post-content">
                           <h1 id="kuksa-quickstart">Kuksa Quickstart</h1>
 <p>The quickest possible way to get Kuksa up and running</p>
 <p><em>Note: The examples in this document do not use TLS or access control.</em>
@@ -307,7 +310,7 @@ Test Client&gt; quit
 <p>To realize your ideas with Kuksa you need to write programs that interact with its API. The easiest way to achieve this is using our Python library.</p>
 <h3 id="generating-data">Generating data</h3>
 <p>Create a file <code>speed_provider.py</code> with the following content</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">from</span> kuksa_client.grpc <span style="color:#f92672">import</span> VSSClient
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">from</span> kuksa_client.grpc <span style="color:#f92672">import</span> VSSClient
 </span></span><span style="display:flex;"><span><span style="color:#f92672">from</span> kuksa_client.grpc <span style="color:#f92672">import</span> Datapoint
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#f92672">import</span> time
@@ -324,7 +327,7 @@ Test Client&gt; quit
 <pre tabindex="0"><code>python ./speed_provider.py
 </code></pre><h3 id="subscribing-data">Subscribing data:</h3>
 <p>Create a file <code>speed_subscriber.py</code> with the following content</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">from</span> kuksa_client.grpc <span style="color:#f92672">import</span> VSSClient
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#f92672">from</span> kuksa_client.grpc <span style="color:#f92672">import</span> VSSClient
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#66d9ef">with</span> VSSClient(<span style="color:#e6db74">&#39;127.0.0.1&#39;</span>, <span style="color:#ae81ff">55555</span>) <span style="color:#66d9ef">as</span> client:
 </span></span><span style="display:flex;"><span>
@@ -375,22 +378,244 @@ The second-most important thing is: For VSS actuatorss, it is expected that you 
 </code></pre><p>In kuksa-client cli you do</p>
 <pre tabindex="0"><code>Test Client&gt; setTargetValue Vehicle.Body.Trunk.Rear.IsOpen True
 </code></pre><p>In the code examples above you would do</p>
-<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>client<span style="color:#f92672">.</span>set_target_values({
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>client<span style="color:#f92672">.</span>set_target_values({
 </span></span><span style="display:flex;"><span>        <span style="color:#e6db74">&#39;Vehicle.Body.Trunk.Rear.IsOpen&#39;</span>: Datapoint(<span style="color:#66d9ef">True</span>),
 </span></span><span style="display:flex;"><span>    })
 </span></span></code></pre></div><h3 id="all-i-see-is-python-shouldnt-this-be-high-performance">All I see is Python, shouldn&rsquo;t this be high-performance?</h3>
 <p>Our Python library makes it easy to interact with Databroker. While this is often sufficient for many applications, you are not limited by it: Databroker&rsquo;s native interface is based on gRPC, a high-performance GRPC framework. gRPC enables you to generate bindings for <em>any</em> language. Check the <a href="https://grpc.io">gRPC website</a> and take a look at the <a href="https://github.com/eclipse-kuksa/kuksa-databroker/tree/main/proto">Databroker interface definitions</a>.</p>
 
                         </div>
+                        
+                        
 
                     </div>
+                    
+
+                    
+
+                    
+
+                    <div class="col-md-3">
+
+                        
+
+                        
+
+
+
+
+
+
+
+<div class="panel panel-default sidebar-menu">
+
+    <div class="panel-heading">
+        <h3 class="panel-title">Categories</h3>
+    </div>
+
+    <div class="panel-body">
+        <ul class="nav nav-pills nav-stacked">
+            
+            
+            <li >
+                <a href="/kuksa-website/categories/dissemination">DISSEMINATION (14)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/implementation">IMPLEMENTATION (6)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/introduction">INTRODUCTION (1)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/release">RELEASE (1)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/rover">ROVER (1)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/use-cases">USE-CASES (3)</a>
+            </li>
+            
+        </ul>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+<div class="panel sidebar-menu">
+
+    <div class="panel-heading">
+        <h3 class="panel-title">Tags</h3>
+    </div>
+
+    <div class="panel-body">
+        <ul class="tag-cloud">
+            
+            
+            <li >
+                <a href="/kuksa-website/tags/appstore"><i class="fas fa-tags"></i> appstore</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/audit"><i class="fas fa-tags"></i> audit</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/authentication"><i class="fas fa-tags"></i> authentication</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/bcx"><i class="fas fa-tags"></i> bcx</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/can"><i class="fas fa-tags"></i> can</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/dbc"><i class="fas fa-tags"></i> dbc</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/demo"><i class="fas fa-tags"></i> demo</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/ece18"><i class="fas fa-tags"></i> ece18</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/ecf18"><i class="fas fa-tags"></i> ecf18</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/eclipse-kuksa"><i class="fas fa-tags"></i> eclipse kuksa</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/eclipse-kuksa-@-eclipsecon19"><i class="fas fa-tags"></i> eclipse kuksa @ eclipsecon19</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/feeder"><i class="fas fa-tags"></i> feeder</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/fh-dortmund"><i class="fas fa-tags"></i> fh-dortmund</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/gateway"><i class="fas fa-tags"></i> gateway</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/implementation"><i class="fas fa-tags"></i> implementation</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/iot"><i class="fas fa-tags"></i> iot</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/j1939"><i class="fas fa-tags"></i> j1939</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/ko%c3%a7sistem"><i class="fas fa-tags"></i> koçsistem</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/kuksa.val"><i class="fas fa-tags"></i> kuksa.val</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/magazine"><i class="fas fa-tags"></i> magazine</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/netas"><i class="fas fa-tags"></i> netas</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/neta%c5%9f"><i class="fas fa-tags"></i> netaş</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/obd"><i class="fas fa-tags"></i> obd</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/open-hardware"><i class="fas fa-tags"></i> open hardware</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/otokar"><i class="fas fa-tags"></i> otokar</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/oulanka"><i class="fas fa-tags"></i> oulanka</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/rover"><i class="fas fa-tags"></i> rover</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/scr"><i class="fas fa-tags"></i> scr</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/security"><i class="fas fa-tags"></i> security</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/sumo"><i class="fas fa-tags"></i> sumo</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/taskit"><i class="fas fa-tags"></i> taskit</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/vr"><i class="fas fa-tags"></i> vr</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/vss"><i class="fas fa-tags"></i> vss</a>
+            </li>
+            
+        </ul>
+    </div>
+
+</div>
+
+
+
+
+
+
+                        
+
+                    </div>
+                    
+
+                    
 
                 </div>
                 
 
             </div>
-            
-
             
         </div>
         
@@ -423,7 +648,7 @@ The second-most important thing is: For VSS actuatorss, it is expected that you 
     <div class="container">
         <div class="col-md-12">
             
-            <p class="pull-left">Copyright © 2018-2022 The Eclipse Foundation. All Rights Reserved.</p>
+            <p class="pull-left">Copyright © 2018-2026 The Eclipse Foundation. All Rights Reserved.</p>
             
             <p class="pull-right">
               Template by <a href="https://bootstrapious.com/universal-business-e-commerce-template">Bootstrapious</a>.

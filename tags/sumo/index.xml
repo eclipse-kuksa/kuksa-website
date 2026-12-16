@@ -4,7 +4,7 @@
     <title>SUMO on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/sumo/</link>
     <description>Recent content in SUMO on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 28 May 2019 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/sumo/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2019/05/28/2019-05-28-when-kuksa-meets-sumo/</link>
       <pubDate>Tue, 28 May 2019 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2019/05/28/2019-05-28-when-kuksa-meets-sumo/</guid>
-      <description>This video features an approach for connecting the Eclipse SUMO track simulation with the open source connected vehicle ecosystem Eclipse Kuksa. More precisely, Eclipse SUMO is used to simulate traffic scenarios including microscopic properties like the position or emission. The generated data of each vehicle is then be sent to the message gateway of the Kuksa IoT Cloud platform and delegated to an according example service that consumes the data.</description>
+      <description>&lt;p&gt;This video features an approach for connecting the Eclipse SUMO track simulation with the open source connected vehicle ecosystem Eclipse Kuksa. More precisely, Eclipse SUMO is used to simulate traffic scenarios including microscopic properties like the position or emission. The generated data of each vehicle is then be sent to the message gateway of the Kuksa IoT Cloud platform and delegated to an according example service that consumes the data.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

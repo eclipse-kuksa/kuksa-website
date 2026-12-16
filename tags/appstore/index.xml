@@ -4,7 +4,7 @@
     <title>Appstore on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/appstore/</link>
     <description>Recent content in Appstore on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 30 Aug 2018 13:47:08 +0200</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/appstore/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/08/30/2018-08-30-hack0818/</link>
       <pubDate>Thu, 30 Aug 2018 13:47:08 +0200</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/08/30/2018-08-30-hack0818/</guid>
-      <description>Hacking 3 Days @ IDiAL, FH-Dortmund, for Eclipse Kuksa Features 13 Hackers met in Dortmund on August, 28th until 30th of August to work on an end-to-end use case scenario along with new Eclipse Kuksa technologies. 20 CQs, 2 major GitHub pull-requests, and 21035 LOCs were the results. Of course, the LOCs also contain content from work prior to the Hackathon.&#xA;More precisely, the Eclipse Kuksa Appstore was migrated to an Eclipse HawkBit Server, that transmits applications wirelessly to an Eclipse HawkBit client running on a device (Raspberry Pi) that runs the Kuksa adapted AGL (Automotive Grade Linux + Kuksa technologies).</description>
+      <description>&lt;h2 id=&#34;hacking-3-days--idial-fh-dortmund-for-eclipse-kuksa-features&#34;&gt;Hacking 3 Days @ IDiAL, FH-Dortmund, for Eclipse Kuksa Features&lt;/h2&gt;&#xA;&lt;p&gt;13 Hackers met in Dortmund on August, 28th until 30th of August to work on an end-to-end use case scenario along with new Eclipse Kuksa technologies.&#xA;&lt;strong&gt;20 CQs, 2 major GitHub pull-requests, and 21035 LOCs&lt;/strong&gt;    were the results. Of course, the LOCs also contain content from work prior to the Hackathon.&lt;/p&gt;&#xA;&lt;p&gt;More precisely, the &lt;strong&gt;Eclipse Kuksa Appstore&lt;/strong&gt; was migrated to an Eclipse HawkBit Server, that transmits applications wirelessly to an Eclipse HawkBit client running on a device (Raspberry Pi) that runs the Kuksa adapted AGL (Automotive Grade Linux + Kuksa technologies). After successfully downloading the image, an &lt;strong&gt;installer&lt;/strong&gt; unpacks and installs the downloaded image, such that the application, downloaded from the Kuksa Appstore, is executed on the target device.&#xA;Transmissions are thereby accompanied by certificates and tokens to ensure a &lt;strong&gt;secure and authenticated&lt;/strong&gt; data transmission and management.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

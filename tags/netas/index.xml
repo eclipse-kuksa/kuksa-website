@@ -4,7 +4,7 @@
     <title>Netas on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/netas/</link>
     <description>Recent content in Netas on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 19 Sep 2019 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/netas/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2019/09/19/2019-09-19-netas/</link>
       <pubDate>Thu, 19 Sep 2019 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2019/09/19/2019-09-19-netas/</guid>
-      <description>The APPSTACLE project members and Eclipse Kuksa developers met in mid September 2019 to work on common challenges, release planning, documentation, and specifically technologies around the Eclipse Kuksa Appstore. Many issues could be resolved and the path to Eclipse Kuksa 0.1.0 looks promising!</description>
+      <description>&lt;p&gt;The APPSTACLE project members and Eclipse Kuksa developers met in mid September 2019 to work on common challenges, release planning, documentation, and specifically technologies around the Eclipse Kuksa Appstore.&#xA;Many issues could be resolved and the path to Eclipse Kuksa 0.1.0 looks promising!&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

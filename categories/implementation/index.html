@@ -18,7 +18,7 @@
 
 <meta name="description" content="Eclipse KUKSA community website">
 
-<meta name="generator" content="Hugo 0.123.7">
+<meta name="generator" content="Hugo 0.155.2">
 
 
 <link href='//fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,500,700,800' rel='stylesheet' type='text/css'>
@@ -36,7 +36,7 @@
 
 
 
-<link href="/kuksa-website/css/custom.css?1733861589" rel="stylesheet">
+<link href="/kuksa-website/css/custom.css?1797410806" rel="stylesheet">
 
 
 
@@ -374,8 +374,13 @@
                                         
                                     </div>
                                     
-                                    <p class="intro">Applications that utilize artifacts from the Kuksa project need to rely on the secure execution of these components. We are, therefore, happy to announce the publication of an external audit report carried out by Quarkslab. The audit was facilitated through OSTIF and the Eclipse Foundation and made possible by the funding the Eclipse Foundation received from the Alpha-Omega project.
-The audit was scoped on the KUKSA databroker and the respective Python client SDK.</p>
+                                    <p class="intro"><p>Applications that utilize artifacts from the Kuksa project need to rely on the secure execution of these components. We are, therefore, happy to announce the publication of an external audit report carried out by <a href="https://www.quarkslab.com">Quarkslab</a>. The audit was facilitated through <a href="https://ostif.org">OSTIF</a> and the <a href="https://www.eclipse.org">Eclipse Foundation</a> and made possible by the funding the Eclipse Foundation received from the <a href="https://openssf.org/community/alpha-omega/">Alpha-Omega project</a>.</p>
+<ul>
+<li>The audit was scoped on the KUKSA databroker and the respective Python client SDK.</li>
+<li>There were 19 findings, of which two had a high severity.</li>
+<li>The KUKSA team fixed most findings before the release of the report.</li>
+</ul>
+<p>In this post, we explain some of the findings and how they were addressed. The full audit report is <a href="https://ostif.org/wp-content/uploads/2024/05/Kuksaaudit1.2.pdf">available here</a></p></p>
                                     <p class="read-more"><a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2024/05/21/2024-05-21-audit/" class="btn btn-template-main">Continue reading</a>
                                     </p>
                                     
@@ -443,8 +448,8 @@ The audit was scoped on the KUKSA databroker and the respective Python client SD
                                         
                                     </div>
                                     
-                                    <p class="intro">KUKSA has been at the FOSDEM 2023 in Brussels. We show-cased how the Eclipse KUKSA project can help to leverage the advantages of a standardized description of vehicle signals
-The talk presented the architectural answer given by the Eclipse KUKSA project to leverage the COVESA Vehicle Signal Specification inside a vehicle. It showed how to use KUKSA components to gather and transform the data from lower embedded layers in the vehicle, and providing them in a secure way to apps and services.</p>
+                                    <p class="intro"><p>KUKSA has been at the FOSDEM 2023 in Brussels. We show-cased how the Eclipse KUKSA project can help to leverage the advantages of a standardized description of vehicle signals</p>
+<p>The talk presented the architectural answer given by the Eclipse KUKSA project to leverage the COVESA Vehicle Signal Specification inside a vehicle. It showed how to use KUKSA components to gather and transform the data from lower embedded layers in the vehicle, and providing them in a secure way to apps and services.</p></p>
                                     <p class="read-more"><a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2023/02/17/2023-02-17-fosdem2023/" class="btn btn-template-main">Continue reading</a>
                                     </p>
                                     
@@ -512,9 +517,24 @@ The talk presented the architectural answer given by the Eclipse KUKSA project t
                                         
                                     </div>
                                     
-                                    <p class="intro">If you have followed KUKSA over the last years you know the KUKSA OBD Prototyping Platform, a Raspberry CM3-based OBD dongle. Now we are proud to present the second iteration of the KUKSA hardware. As we are not limited to OBD anymore, a small rename was in order, so let&rsquo;s welcome the
-KUKSA CANOPi Platform a Rapid Prototyping Hardware for Software Defined Vehicle Applications. So what is new?
-Two independent MCP251xFD based CAN-FD interfaces.</p>
+                                    <p class="intro"><p>If you have followed  KUKSA over the last years you know the KUKSA OBD Prototyping Platform, a Raspberry CM3-based OBD dongle. Now we are proud to present the second iteration of the KUKSA hardware. As we are not limited to OBD anymore, a small rename was in order, so let&rsquo;s welcome the</p>
+<h1 id="kuksa-canopi-platform">KUKSA CANOPi Platform</h1>
+<p>a Rapid Prototyping Hardware for Software Defined Vehicle Applications. So what is new?</p>
+<ul>
+<li>Two independent <a href="https://www.microchip.com/en-us/product/MCP2518FD">MCP251xFD</a> based <a href="https://en.wikipedia.org/wiki/CAN_FD">CAN-FD</a> interfaces. This allows you to interface classic CAN interfaces as well as CAN-FD busses in your vehicle at full line rate.</li>
+<li>Based on the <a href="https://www.raspberrypi.com/products/compute-module-4">Raspberry Pi Compute Module 4</a>, which provides you a lot more features and compute power than the previous version
+<ul>
+<li>Quad Core Cortex A72 processor</li>
+<li>Up to 8GB of RAM</li>
+<li>Integrated wireless lan and bluetooth option</li>
+</ul>
+</li>
+<li>Support for 4 USB ports, 2 of them with USB 3.0 (USB 3.1 Gen 1)</li>
+<li><a href="https://www.nxp.com/products/peripherals">PCF85036A Realtime clock</a>: So your security certificates also survive (unplanned) reboots, and you have a solid time reference even without Internet connectivity</li>
+<li>Most requested feature in the old version: CANOPi can be powered using a barrel jack. No need to rig OBD-plug based power solutions for your desk</li>
+<li>2 sandwiched boards, even smaller than the first version</li>
+</ul>
+<p>On top of that, we kept all the features that made the first version awesome:</p></p>
                                     <p class="read-more"><a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2022/03/24/2022-03-24-canopi/" class="btn btn-template-main">Continue reading</a>
                                     </p>
                                     
@@ -582,7 +602,7 @@ Two independent MCP251xFD based CAN-FD interfaces.</p>
                                         
                                     </div>
                                     
-                                    <p class="intro">This video features an approach for connecting the Eclipse SUMO track simulation with the open source connected vehicle ecosystem Eclipse Kuksa. More precisely, Eclipse SUMO is used to simulate traffic scenarios including microscopic properties like the position or emission. The generated data of each vehicle is then be sent to the message gateway of the Kuksa IoT Cloud platform and delegated to an according example service that consumes the data.</p>
+                                    <p class="intro"><p>This video features an approach for connecting the Eclipse SUMO track simulation with the open source connected vehicle ecosystem Eclipse Kuksa. More precisely, Eclipse SUMO is used to simulate traffic scenarios including microscopic properties like the position or emission. The generated data of each vehicle is then be sent to the message gateway of the Kuksa IoT Cloud platform and delegated to an according example service that consumes the data.</p></p>
                                     <p class="read-more"><a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2019/05/28/2019-05-28-when-kuksa-meets-sumo/" class="btn btn-template-main">Continue reading</a>
                                     </p>
                                     
@@ -650,8 +670,11 @@ Two independent MCP251xFD based CAN-FD interfaces.</p>
                                         
                                     </div>
                                     
-                                    <p class="intro">Hacking 3 Days @ IDiAL, FH-Dortmund, for Eclipse Kuksa Features 13 Hackers met in Dortmund on August, 28th until 30th of August to work on an end-to-end use case scenario along with new Eclipse Kuksa technologies. 20 CQs, 2 major GitHub pull-requests, and 21035 LOCs were the results. Of course, the LOCs also contain content from work prior to the Hackathon.
-More precisely, the Eclipse Kuksa Appstore was migrated to an Eclipse HawkBit Server, that transmits applications wirelessly to an Eclipse HawkBit client running on a device (Raspberry Pi) that runs the Kuksa adapted AGL (Automotive Grade Linux + Kuksa technologies).</p>
+                                    <p class="intro"><h2 id="hacking-3-days--idial-fh-dortmund-for-eclipse-kuksa-features">Hacking 3 Days @ IDiAL, FH-Dortmund, for Eclipse Kuksa Features</h2>
+<p>13 Hackers met in Dortmund on August, 28th until 30th of August to work on an end-to-end use case scenario along with new Eclipse Kuksa technologies.
+<strong>20 CQs, 2 major GitHub pull-requests, and 21035 LOCs</strong>    were the results. Of course, the LOCs also contain content from work prior to the Hackathon.</p>
+<p>More precisely, the <strong>Eclipse Kuksa Appstore</strong> was migrated to an Eclipse HawkBit Server, that transmits applications wirelessly to an Eclipse HawkBit client running on a device (Raspberry Pi) that runs the Kuksa adapted AGL (Automotive Grade Linux + Kuksa technologies). After successfully downloading the image, an <strong>installer</strong> unpacks and installs the downloaded image, such that the application, downloaded from the Kuksa Appstore, is executed on the target device.
+Transmissions are thereby accompanied by certificates and tokens to ensure a <strong>secure and authenticated</strong> data transmission and management.</p></p>
                                     <p class="read-more"><a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2018/08/30/2018-08-30-hack0818/" class="btn btn-template-main">Continue reading</a>
                                     </p>
                                     
@@ -719,9 +742,17 @@ More precisely, the Eclipse Kuksa Appstore was migrated to an Eclipse HawkBit Se
                                         
                                     </div>
                                     
-                                    <p class="intro">Eclipse Kuksa&rsquo;s initial contribution was successfully submitted to the GitHub repositories. We are working on a roadmap to present planned activities for upcoming contributions. Apart from the three major Kuksa parts, i.e.,
-kuksa.invehicle kuksa.cloud kuksa.ide additional repositories will cover specific use-cases, builds, tests, and other features within:
-kuksa.apps kuksa.integration </p>
+                                    <p class="intro"><p>Eclipse Kuksa&rsquo;s initial contribution was successfully submitted to the <a href="https://github.com/eclipse?utf8=%E2%9C%93&amp;q=kuksa&amp;type=&amp;language=">GitHub repositories</a>. We are working on a roadmap to present planned activities for upcoming contributions. Apart from the three major Kuksa parts, i.e.,</p>
+<ul>
+<li><a href="https://github.com/eclipse/kuksa.invehicle">kuksa.invehicle</a></li>
+<li><a href="https://github.com/eclipse/kuksa.cloud">kuksa.cloud</a></li>
+<li><a href="https://github.com/eclipse/kuksa.ide">kuksa.ide</a></li>
+</ul>
+<p>additional repositories will cover specific use-cases, builds, tests, and other features within:</p>
+<ul>
+<li><a href="https://github.com/eclipse/kuksa.apps">kuksa.apps</a></li>
+<li><a href="https://github.com/eclipse/kuksa.integration">kuksa.integration</a></li>
+</ul></p>
                                     <p class="read-more"><a href="https://eclipse-kuksa.github.io/kuksa-website/blog/2018/06/05/2018-06-05-initialcontribution/" class="btn btn-template-main">Continue reading</a>
                                     </p>
                                     
@@ -998,7 +1029,7 @@ kuksa.apps kuksa.integration </p>
     <div class="container">
         <div class="col-md-12">
             
-            <p class="pull-left">Copyright © 2018-2022 The Eclipse Foundation. All Rights Reserved.</p>
+            <p class="pull-left">Copyright © 2018-2026 The Eclipse Foundation. All Rights Reserved.</p>
             
             <p class="pull-right">
               Template by <a href="https://bootstrapious.com/universal-business-e-commerce-template">Bootstrapious</a>.

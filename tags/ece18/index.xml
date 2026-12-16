@@ -4,7 +4,7 @@
     <title>Ece18 on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/ece18/</link>
     <description>Recent content in Ece18 on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 24 Oct 2018 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/ece18/index.xml" rel="self" type="application/rss+xml" />
@@ -13,14 +13,14 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/10/24/2018-10-24-ece2018-automotive-meets-iot/</link>
       <pubDate>Wed, 24 Oct 2018 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/10/24/2018-10-24-ece2018-automotive-meets-iot/</guid>
-      <description>Sebastian Schildt (Robert Bosch GmbH) made a very interesting and well received presentation of the Kuksa project at EclipseCon Europe 2018.&#xA;Check it out!</description>
+      <description>&lt;p&gt;Sebastian Schildt (Robert Bosch GmbH) made a very interesting and well received presentation of the Kuksa project at EclipseCon Europe 2018.&lt;/p&gt;&#xA;&lt;p&gt;Check it out!&lt;/p&gt;&#xA;&lt;div style=&#34;position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;&#34;&gt;&#xA;      &lt;iframe allow=&#34;accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen&#34; loading=&#34;eager&#34; referrerpolicy=&#34;strict-origin-when-cross-origin&#34; src=&#34;https://www.youtube.com/embed/tD8pt7WMbuQ?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0&#34; style=&#34;position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;&#34; title=&#34;YouTube video&#34;&gt;&lt;/iframe&gt;&#xA;    &lt;/div&gt;</description>
     </item>
     <item>
       <title>EclipseCon Europe and ESE Kongress events</title>
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/10/22/2018-10-22-ece1018ese1218/</link>
       <pubDate>Mon, 22 Oct 2018 12:13:28 +0200</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/10/22/2018-10-22-ece1018ese1218/</guid>
-      <description>EclipseCon France 2018 Eclipse Kuksa and its latest development activities will be presented along with the talk Automotive meets IoT: Innovating your Future Vehicle at EclipseCon Europe 2018 in Ludwigsburg, Germany.&#xA;Embedded Software Engineering Kongress 2018 In addition to the EclipseCon Europe event, you can join us at the ESE Kongress in Sindelfingen, Germany, on December, 6th. The talk &amp;ldquo;Überwindung der Silos – Revolution für vernetzte Fahrzeuge&amp;rdquo;, that means &amp;lsquo;Overcoming the Silos - Revolution for Connected Vehicles&amp;rsquo;, will be held at 16:45 o&amp;rsquo;clock (4:45pm) and will cover both a generic as well as detailed descriptions of the three Eclipse Kuksa platforms (a) In-Vehicle, (b) IDE, and ( c) Cloud.</description>
+      <description>&lt;h2 id=&#34;eclipsecon-france-2018&#34;&gt;EclipseCon France 2018&lt;/h2&gt;&#xA;&lt;p&gt;Eclipse Kuksa and its latest development activities will be presented along with the talk &lt;a href=&#34;https://www.eclipsecon.org/europe2018/sessions/automotive-meets-iot-innovating-your-future-vehicle&#34;&gt;Automotive meets IoT: Innovating your Future Vehicle&lt;/a&gt; at &lt;strong&gt;EclipseCon Europe&lt;/strong&gt; 2018 in Ludwigsburg, Germany.&lt;/p&gt;&#xA;&lt;h2 id=&#34;embedded-software-engineering-kongress-2018&#34;&gt;Embedded Software Engineering Kongress 2018&lt;/h2&gt;&#xA;&lt;p&gt;In addition to the EclipseCon Europe event, you can join us at the &lt;strong&gt;ESE Kongress&lt;/strong&gt; in Sindelfingen, Germany, on December, 6th. The talk &amp;ldquo;Überwindung der Silos – Revolution für vernetzte Fahrzeuge&amp;rdquo;, that means &amp;lsquo;Overcoming the Silos - Revolution for Connected Vehicles&amp;rsquo;,  will be held at 16:45 o&amp;rsquo;clock (4:45pm) and will cover both a generic as well as detailed descriptions of the three Eclipse Kuksa platforms (a) In-Vehicle, (b) IDE, and ( c) Cloud.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

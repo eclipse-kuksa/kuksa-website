@@ -4,7 +4,7 @@
     <title>Magazine on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/magazine/</link>
     <description>Recent content in Magazine on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Fri, 15 Feb 2019 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/magazine/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2019/02/15/2019-02-15-otokar-magazin/</link>
       <pubDate>Fri, 15 Feb 2019 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2019/02/15/2019-02-15-otokar-magazin/</guid>
-      <description>The Turkish consortium composed an article which is published in the monthly public magazine “Otokar Hattı” (“Otokar Production Line” in English).&#xA;Check it out page 6-7, of the following pdf file: Otokar Hatti.&#xA;The article is in Turkish&#xA;Erdem Ergen KoçSistem </description>
+      <description>&lt;p&gt;The Turkish consortium  composed an article which is published in the monthly public magazine “Otokar Hattı” (“Otokar Production Line” in English).&lt;/p&gt;&#xA;&lt;p&gt;Check it out page 6-7, of the following pdf file: &lt;!-- raw HTML omitted --&gt;Otokar Hatti&lt;!-- raw HTML omitted --&gt;.&lt;/p&gt;&#xA;&lt;p&gt;The article is in Turkish&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Erdem Ergen&#xA;KoçSistem&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

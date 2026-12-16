@@ -4,7 +4,7 @@
     <title>Implementation on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/implementation/</link>
     <description>Recent content in Implementation on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 05 Jun 2018 21:49:20 +0200</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/implementation/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/06/05/2018-06-05-initialcontribution/</link>
       <pubDate>Tue, 05 Jun 2018 21:49:20 +0200</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/06/05/2018-06-05-initialcontribution/</guid>
-      <description>Eclipse Kuksa&amp;rsquo;s initial contribution was successfully submitted to the GitHub repositories. We are working on a roadmap to present planned activities for upcoming contributions. Apart from the three major Kuksa parts, i.e.,&#xA;kuksa.invehicle kuksa.cloud kuksa.ide additional repositories will cover specific use-cases, builds, tests, and other features within:&#xA;kuksa.apps kuksa.integration </description>
+      <description>&lt;p&gt;Eclipse Kuksa&amp;rsquo;s initial contribution was successfully submitted to the &lt;a href=&#34;https://github.com/eclipse?utf8=%E2%9C%93&amp;amp;q=kuksa&amp;amp;type=&amp;amp;language=&#34;&gt;GitHub repositories&lt;/a&gt;. We are working on a roadmap to present planned activities for upcoming contributions. Apart from the three major Kuksa parts, i.e.,&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/eclipse/kuksa.invehicle&#34;&gt;kuksa.invehicle&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/eclipse/kuksa.cloud&#34;&gt;kuksa.cloud&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/eclipse/kuksa.ide&#34;&gt;kuksa.ide&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;additional repositories will cover specific use-cases, builds, tests, and other features within:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/eclipse/kuksa.apps&#34;&gt;kuksa.apps&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://github.com/eclipse/kuksa.integration&#34;&gt;kuksa.integration&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

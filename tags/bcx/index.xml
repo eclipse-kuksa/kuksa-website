@@ -4,7 +4,7 @@
     <title>BCX on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/bcx/</link>
     <description>Recent content in BCX on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Wed, 08 May 2024 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/bcx/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2024/05/08/2024-05-08-mixedrealitybcx/</link>
       <pubDate>Wed, 08 May 2024 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2024/05/08/2024-05-08-mixedrealitybcx/</guid>
-      <description>At the recent Bosch Connected Experience (BCX) hackathon, we had the incredible opportunity to fuel the imaginations of around 280 passionate developers, all eager to bring their automotive software concepts to life. Our collaboration with the colleagues at Bosch Digital was nothing short of inspiring, as we equipped these innovators with the tools they needed: hack challenges, hardware, and code templates.&#xA;These resources empowered participants to:&#xA;Craft vehicle applications using Eclipse KUKSA&amp;rsquo;s Databroker abstraction and the Vehicle Signal Specification (VSS).</description>
+      <description>&lt;p&gt;At the recent Bosch Connected Experience (BCX) hackathon, we had the incredible opportunity to fuel the imaginations of around 280 passionate developers, all eager to bring their automotive software concepts to life. Our collaboration with the colleagues at Bosch Digital was nothing short of inspiring, as we equipped these innovators with the tools they needed: hack challenges, hardware, and code templates.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;These resources empowered participants to:&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Craft vehicle applications using Eclipse KUKSA&amp;rsquo;s Databroker abstraction and the Vehicle Signal Specification (VSS).&lt;/li&gt;&#xA;&lt;li&gt;Directly interact with an actual car seat via the KUKSA Databroker.&lt;/li&gt;&#xA;&lt;li&gt;Immerse themselves in a custom VR simulation for a truly hands-on experience.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;Let&amp;rsquo;s delve into how these hackers harnessed these tools to create mixed-reality vehicle setups that blend physical and virtual elements seamlessly.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

@@ -4,7 +4,7 @@
     <title>Rover on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/rover/</link>
     <description>Recent content in Rover on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 31 May 2018 21:49:20 +0200</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/rover/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/05/31/2018-05-31-roverv03/</link>
       <pubDate>Thu, 31 May 2018 21:49:20 +0200</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2018/05/31/2018-05-31-roverv03/</guid>
-      <description>The Rover (SW: Rover Software, HW: Rover Hardware) has been updated to version V03. This includes several migrations of tasks to AGL services and applications, as well major improvements to the Rover&amp;rsquo;s chassis, that provides a more modular structure since components can be flexibly clipped to different positions without the need of screws. The following implementations are though on our roadmap for the next release:&#xA;ACC Parking Marker recognition (using OpenCV) Rover-follow application &amp;hellip;.</description>
+      <description>&lt;p&gt;The Rover (SW: &lt;a href=&#34;https://app4mc-rover.github.io/rover-docs/&#34;&gt;Rover Software&lt;/a&gt;, HW: &lt;a href=&#34;https://wiki.eclipse.org/APP4MC/Rover&#34;&gt;Rover Hardware&lt;/a&gt;) has been updated to version V03. This includes several migrations of tasks to AGL services and applications, as well major improvements to the Rover&amp;rsquo;s chassis, that provides a more modular structure since components can be flexibly clipped to different positions without the need of screws.&#xA;The following implementations are though on our roadmap for the next release:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;ACC&lt;/li&gt;&#xA;&lt;li&gt;Parking&lt;/li&gt;&#xA;&lt;li&gt;Marker recognition (using OpenCV)&lt;/li&gt;&#xA;&lt;li&gt;Rover-follow application&lt;/li&gt;&#xA;&lt;li&gt;&amp;hellip;.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>

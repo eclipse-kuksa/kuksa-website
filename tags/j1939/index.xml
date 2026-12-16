@@ -4,7 +4,7 @@
     <title>J1939 on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/j1939/</link>
     <description>Recent content in J1939 on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Thu, 24 Jun 2021 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/j1939/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2021/06/24/2021-06-24-eclipsesaam-scr-anti-tampering/</link>
       <pubDate>Thu, 24 Jun 2021 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2021/06/24/2021-06-24-eclipsesaam-scr-anti-tampering/</guid>
-      <description>The DIAS project used Eclipse KUKSA to detect tampering in the exhaust cleaning system of a modern truck. Modern internal combustion engines have several advanced exhaust treatment systems to meet emission standards and legislation. In case of Selective Catalytic Reduction (SCR) for diesel engines, a catalyst (“AdBlue®”) is used as consumable. This incurs costs for the operator of diesel vehicles and provides an incentive to unlawfully circumvent those systems.&#xA;The talk presents how the Eclipse KUKSA stack has been used to realize an anti-tampering system for commercial heavy-duty trucks exhaust systems.</description>
+      <description>&lt;p&gt;The &lt;a href=&#34;https://www.dias-project.com&#34;&gt;DIAS project&lt;/a&gt; used Eclipse KUKSA to detect tampering in the exhaust cleaning system of a modern truck.&#xA;Modern internal combustion engines have several advanced exhaust treatment systems to meet emission standards and legislation. In case of Selective Catalytic Reduction (SCR) for diesel engines, a catalyst (“AdBlue®”) is used as consumable. This incurs costs for the operator of diesel vehicles and provides an incentive to unlawfully circumvent those systems.&lt;/p&gt;&#xA;&lt;p&gt;The talk presents how the Eclipse KUKSA stack has been used to realize an anti-tampering system for commercial heavy-duty trucks exhaust systems. It has been presented as part of the &lt;a href=&#34;https://events.eclipse.org/2021/saam-mobility/&#34;&gt;Eclipse SAAM Mobility 2021&lt;/a&gt; conference and  received the Eclipse SAAM Best Paper Award.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>

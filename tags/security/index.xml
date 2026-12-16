@@ -4,7 +4,7 @@
     <title>Security on Eclipse KUKSA</title>
     <link>https://eclipse-kuksa.github.io/kuksa-website/tags/security/</link>
     <description>Recent content in Security on Eclipse KUKSA</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-us</language>
     <lastBuildDate>Tue, 21 May 2024 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/security/index.xml" rel="self" type="application/rss+xml" />
@@ -13,7 +13,7 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2024/05/21/2024-05-21-audit/</link>
       <pubDate>Tue, 21 May 2024 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2024/05/21/2024-05-21-audit/</guid>
-      <description>Applications that utilize artifacts from the Kuksa project need to rely on the secure execution of these components. We are, therefore, happy to announce the publication of an external audit report carried out by Quarkslab. The audit was facilitated through OSTIF and the Eclipse Foundation and made possible by the funding the Eclipse Foundation received from the Alpha-Omega project.&#xA;The audit was scoped on the KUKSA databroker and the respective Python client SDK.</description>
+      <description>&lt;p&gt;Applications that utilize artifacts from the Kuksa project need to rely on the secure execution of these components. We are, therefore, happy to announce the publication of an external audit report carried out by &lt;a href=&#34;https://www.quarkslab.com&#34;&gt;Quarkslab&lt;/a&gt;. The audit was facilitated through &lt;a href=&#34;https://ostif.org&#34;&gt;OSTIF&lt;/a&gt; and the &lt;a href=&#34;https://www.eclipse.org&#34;&gt;Eclipse Foundation&lt;/a&gt; and made possible by the funding the Eclipse Foundation received from the &lt;a href=&#34;https://openssf.org/community/alpha-omega/&#34;&gt;Alpha-Omega project&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;The audit was scoped on the KUKSA databroker and the respective Python client SDK.&lt;/li&gt;&#xA;&lt;li&gt;There were 19 findings, of which two had a high severity.&lt;/li&gt;&#xA;&lt;li&gt;The KUKSA team fixed most findings before the release of the report.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;In this post, we explain some of the findings and how they were addressed. The full audit report is &lt;a href=&#34;https://ostif.org/wp-content/uploads/2024/05/Kuksaaudit1.2.pdf&#34;&gt;available here&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
