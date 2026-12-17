@@ -6,8 +6,43 @@
     <description>Recent content in Tags on Eclipse KUKSA</description>
     <generator>Hugo</generator>
     <language>en-us</language>
-    <lastBuildDate>Tue, 21 May 2024 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 06 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Databroker</title>
+      <link>https://eclipse-kuksa.github.io/kuksa-website/tags/databroker/</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://eclipse-kuksa.github.io/kuksa-website/tags/databroker/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>S-CORE</title>
+      <link>https://eclipse-kuksa.github.io/kuksa-website/tags/s-core/</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://eclipse-kuksa.github.io/kuksa-website/tags/s-core/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Safety</title>
+      <link>https://eclipse-kuksa.github.io/kuksa-website/tags/safety/</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://eclipse-kuksa.github.io/kuksa-website/tags/safety/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SDV</title>
+      <link>https://eclipse-kuksa.github.io/kuksa-website/tags/sdv/</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://eclipse-kuksa.github.io/kuksa-website/tags/sdv/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>VSS</title>
+      <link>https://eclipse-kuksa.github.io/kuksa-website/tags/vss/</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://eclipse-kuksa.github.io/kuksa-website/tags/vss/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Audit</title>
       <link>https://eclipse-kuksa.github.io/kuksa-website/tags/audit/</link>
@@ -41,13 +76,6 @@
       <link>https://eclipse-kuksa.github.io/kuksa-website/tags/vr/</link>
       <pubDate>Wed, 08 May 2024 00:00:00 +0000</pubDate>
       <guid>https://eclipse-kuksa.github.io/kuksa-website/tags/vr/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>VSS</title>
-      <link>https://eclipse-kuksa.github.io/kuksa-website/tags/vss/</link>
-      <pubDate>Wed, 08 May 2024 00:00:00 +0000</pubDate>
-      <guid>https://eclipse-kuksa.github.io/kuksa-website/tags/vss/</guid>
       <description></description>
     </item>
     <item>

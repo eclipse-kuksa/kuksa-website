@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en-us">
+
+  <head>
+    <meta charset="utf-8">
+<meta name="robots" content="all,follow">
+<meta name="googlebot" content="index,follow,snippet,archive">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Seamless, Safe Signal-to-Service Flow: Integrating Eclipse Kuksa Databroker with Eclipse S-CORE</title>
+<meta name="author" content="Benjamin Lippelt / Eclipse Kuksa Team" />
+
+
+
+
+<meta name="keywords" content="iot, smart mobility, kuksa, appstacle, SDV, SOAFEE, S-CORE, Databroker, VSS, Safety">
+
+
+<meta name="description" content="A new Kuksa provider bridges Eclipse S-CORE&rsquo;s mw::com communication layer with the Eclipse Kuksa Databroker, enabling standardized COVESA VSS access and paving the way for safety-related workloads.">
+
+<meta name="generator" content="Hugo 0.155.2">
+
+
+<link href='//fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,500,700,800' rel='stylesheet' type='text/css'>
+
+
+<link rel="stylesheet" href="//use.fontawesome.com/releases/v5.11.2/css/all.css">
+<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+
+
+<link href="/kuksa-website/css/animate.css" rel="stylesheet">
+
+
+
+  <link href="/kuksa-website/css/style.turquoise.css" rel="stylesheet" id="theme-stylesheet">
+
+
+
+<link href="/kuksa-website/css/custom.css?1797478121" rel="stylesheet">
+
+
+
+  <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
+      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
+  <![endif]-->
+
+
+
+<link rel="shortcut icon" href="/kuksa-website/img/favicon.ico" type="image/x-icon" />
+<link rel="apple-touch-icon" href="/kuksa-website/img/apple-touch-icon.png" />
+
+
+<link href="/kuksa-website/css/owl.carousel.css" rel="stylesheet">
+<link href="/kuksa-website/css/owl.theme.css" rel="stylesheet">
+
+
+<link rel="alternate" href="https://eclipse-kuksa.github.io/index.xml" type="application/rss+xml" title="Eclipse KUKSA">
+
+
+
+
+
+
+
+
+<meta property="og:locale" content="en_us">
+<meta property="og:site_name" content="Eclipse KUKSA">
+<meta property="og:title" content="Seamless, Safe Signal-to-Service Flow: Integrating Eclipse Kuksa Databroker with Eclipse S-CORE">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://eclipse-kuksa.github.io/kuksa-website/blog/2026/11/06/2026-11-06-kuksa_s-core/" />
+<meta property="og:description" content="A new Kuksa provider bridges Eclipse S-CORE&rsquo;s mw::com communication layer with the Eclipse Kuksa Databroker, enabling standardized COVESA VSS access and paving the way for safety-related workloads.">
+<meta property="og:image" content="https://eclipse-kuksa.github.io/kuksa-website/img/banners/2026-11-06-S-CORE-Banner.png">
+<meta property="og:image:type" content="image/png">
+
+
+
+  <meta property="og:image:width" content="1274">
+  <meta property="og:image:height" content="266">
+
+
+<meta property="og:updated_time" content="2026-11-06T00:00:00Z">
+
+  
+  
+  <meta property="article:section" content="use-cases">
+  <meta property="article:tag" content="S-CORE">
+  <meta property="article:tag" content="Databroker">
+  <meta property="article:tag" content="VSS">
+  <meta property="article:tag" content="Safety">
+  <meta property="article:tag" content="SDV">
+  
+  
+  <meta property="article:published_time" content="2026-11-06T00:00:00Z">
+  <meta property="article:modified_time" content="2026-11-06T00:00:00Z">
+
+
+
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="twitter:title" content="Seamless, Safe Signal-to-Service Flow: Integrating Eclipse Kuksa …">
+
+<meta name="twitter:image" content="https://eclipse-kuksa.github.io/kuksa-website/img/banners/2026-11-06-S-CORE-Banner.png">
+
+<meta name="twitter:description" content="A new Kuksa provider bridges Eclipse S-CORE&rsquo;s mw::com communication layer with the Eclipse Kuksa Databroker, enabling standardized COVESA VSS access and paving the way for safety-related …">
+
+
+    
+  </head>
+
+  <body>
+
+    <div id="all">
+
+        
+
+
+        <header class="navbar-affixed-top" data-spy="affix" data-offset-top="62">
+    <div class="navbar navbar-default yamm " role="navigation" id="navbar">
+        <div class="container">
+            <div class="navbar-header">
+                <a class="navbar-brand home" href="/">
+                    
+                      <img src="/kuksa-website/img/kuksa-logo-h-209x79.png" alt="Seamless, Safe Signal-to-Service Flow: Integrating Eclipse Kuksa Databroker with Eclipse S-CORE logo" class="hidden-xs hidden-sm" />
+                      <img src="/kuksa-website/img/kuksa-logo-h-209x79.png" alt="Seamless, Safe Signal-to-Service Flow: Integrating Eclipse Kuksa Databroker with Eclipse S-CORE logo" class="visible-xs visible-sm" />
+                    
+                    <span class="sr-only">Seamless, Safe Signal-to-Service Flow: Integrating Eclipse Kuksa Databroker with Eclipse S-CORE - go to homepage</span>
+                </a>
+                <div class="navbar-buttons">
+                    <button type="button" class="navbar-toggle btn-template-main" data-toggle="collapse" data-target="#navigation">
+                      <span class="sr-only">Toggle Navigation</span>
+                        <i class="fas fa-align-justify"></i>
+                    </button>
+                </div>
+            </div>
+            
+
+            <div class="navbar-collapse collapse" id="navigation">
+                <ul class="nav navbar-nav navbar-right">
+                  
+
+                  
+                  
+                  
+
+                  
+
+                  
+
+                  
+
+                  
+                  <li class="dropdown ">
+                    <a href="/kuksa-website/">Home</a>
+                  </li>
+                  
+                  
+                  
+                  
+
+                  
+
+                  
+
+                  
+
+                  
+                  <li class="dropdown ">
+                    <a href="/kuksa-website/about">Vision</a>
+                  </li>
+                  
+                  
+                  
+                  
+
+                  
+
+                  
+
+                  
+
+                  
+                  <li class="dropdown ">
+                    <a href="/kuksa-website/quickstart">Quickstart</a>
+                  </li>
+                  
+                  
+                  
+                  
+
+                  
+
+                  
+
+                  
+
+                  
+                  <li class="dropdown ">
+                    <a href="/kuksa-website/contributing">Contributing</a>
+                  </li>
+                  
+                  
+                  
+                  
+
+                  
+
+                  
+
+                  
+
+                  
+                  <li class="dropdown ">
+                    <a href="/kuksa-website/blog">Blog</a>
+                  </li>
+                  
+                  
+                  
+                  
+
+                  
+
+                  
+
+                  
+
+                  
+                  <li class="dropdown ">
+                    <a href="/kuksa-website/publications">Videos &amp; Publications</a>
+                  </li>
+                  
+                  
+                  
+                  
+
+                  
+
+                  
+
+                  
+
+                  
+                  <li class="dropdown ">
+                    <a href="/kuksa-website/resources">Resources</a>
+                  </li>
+                  
+                  
+                </ul>
+            </div>
+            
+
+            <div class="collapse clearfix" id="search">
+                <form class="navbar-form" role="search">
+                    <div class="input-group">
+                        <input type="text" class="form-control" placeholder="Search">
+                        <span class="input-group-btn">
+                    <button type="submit" class="btn btn-template-main"><i class="fas fa-search"></i></button>
+                </span>
+                    </div>
+                </form>
+            </div>
+            
+        </div>
+    </div>
+</header>
+
+
+
+
+        <div id="heading-breadcrumbs">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <h1>Seamless, Safe Signal-to-Service Flow: Integrating Eclipse Kuksa Databroker with Eclipse S-CORE</h1>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+        <div id="content">
+            <div class="container">
+
+                <div class="row">
+
+                    
+
+                    <div class="col-md-9" id="blog-post">
+
+                        
+                          <p class="text-muted text-uppercase mb-small text-right">
+                            
+                             | 
+                            
+                              
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                                  
+                              
+                              November 6, 2026
+                            
+                          </p>
+                        
+
+                        <div id="post-content">
+                          <p>We are happy to share an important milestone in the Eclipse Software-Defined Vehicle (SDV) ecosystem: the integration of the <strong>Eclipse Kuksa Databroker</strong> with <strong>Eclipse S-CORE</strong>. The implementation has been done by members of the recently founded <a href="https://eclipsesdv.org/news/new-sig-bharat-samanvaya-for-sdv/">Bharat Samanvaya SIG</a> in India.</p>
+<p>By connecting these two open-source building blocks, we are taking a concrete step toward a standardized, modular, and safety-aware signal-to-service architecture in modern vehicles.</p>
+<h2 id="bridging-two-sdv-worlds">Bridging Two SDV Worlds</h2>
+<p>To connect the vehicle&rsquo;s core runtime environment with higher-level vehicle services, we have developed a dedicated <strong>Kuksa provider</strong> that interfaces directly with Eclipse S-CORE’s <code>mw::com</code> communication layer.</p>
+<p>Instead of relying on custom, proprietary glue code to move data from lower-level vehicle systems into the service layer, this provider acts as a native bridge:</p>
+<ul>
+<li><strong>Direct VSS Exposure for S-CORE Applications:</strong> Applications running on Eclipse S-CORE can now expose vehicle data mapped to the <strong>COVESA Vehicle Signal Specification (VSS)</strong> directly to the Kuksa Databroker.</li>
+<li><strong>Foundation for Safety Workloads:</strong> Integrating directly with <code>mw::com</code> is a critical architectural step toward supporting safety-related workloads on COVESA VSS signals within our overall system approach. It establishes a clear path for handling data flows where reliability and determinism matter.</li>
+<li><strong>Hardware Abstraction for Developers:</strong> Application developers gain clean, standardized, high-level APIs via the Databroker without needing to deal with underlying transport specifics or low-level hardware dependencies.</li>
+</ul>
+<h2 id="how-it-works-in-practice">How It Works in Practice</h2>
+<p>In a typical deployment, an S-CORE application publishes or updates signal values through <code>mw::com</code>. The new Kuksa provider subscribes to these <code>mw::com</code> events/fields, translates the payloads according to the defined VSS data model, and feeds them into the Kuksa Databroker via its standard gRPC interface.</p>
+<p>From there, any authorized in-vehicle service, edge application, or cloud connector can consume or act upon those VSS signals using standard Kuksa client SDKs.</p>
+<h2 id="why-this-matters-for-the-sdv-ecosystem">Why This Matters for the SDV Ecosystem</h2>
+<p>Decoupling application logic from underlying E/E architectures and hardware platforms is one of the core promises of the Software-Defined Vehicle. By combining Eclipse S-CORE&rsquo;s deterministic communication capabilities with Eclipse Kuksa&rsquo;s standardized VSS data broker:</p>
+<ol>
+<li><strong>Portability increases:</strong> Vehicle applications built against VSS APIs remain independent of the underlying middleware transport.</li>
+<li><strong>Safety is considered by design:</strong> Rather than treating safety as an afterthought, bridging <code>mw::com</code> anchors the signal-to-service flow in an architecture built with safety requirements in mind.</li>
+<li><strong>Faster iteration cycles:</strong> OEMs, Tier-1 suppliers, and open-source developers can develop, test, and deploy new vehicle features faster—ready for continuous Over-the-Air (OTA) updates.</li>
+</ol>
+<h2 id="get-involved">Get Involved</h2>
+<p>Want to try out the integration or contribute to the codebase?</p>
+<ul>
+<li>Explore the provider implementation in the <a href="https://github.com/eclipse-kuksa">Eclipse Kuksa GitHub Organization</a>.</li>
+<li>Learn more about the core runtime in the <a href="https://projects.eclipse.org/projects/automotive.s-core">Eclipse S-CORE Project</a>.</li>
+<li>Join our community discussions and share your feedback via our <a href="https://eclipse-kuksa.github.io/kuksa-website/resources/">Kuksa Community Channels</a>.</li>
+</ul>
+
+                        </div>
+                        
+                        
+
+                    </div>
+                    
+
+                    
+
+                    
+
+                    <div class="col-md-3">
+
+                        
+
+                        
+
+
+
+
+
+
+
+<div class="panel panel-default sidebar-menu">
+
+    <div class="panel-heading">
+        <h3 class="panel-title">Categories</h3>
+    </div>
+
+    <div class="panel-body">
+        <ul class="nav nav-pills nav-stacked">
+            
+            
+            <li >
+                <a href="/kuksa-website/categories/dissemination">DISSEMINATION (14)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/implementation">IMPLEMENTATION (6)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/introduction">INTRODUCTION (1)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/release">RELEASE (1)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/rover">ROVER (1)</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/categories/use-cases">USE-CASES (4)</a>
+            </li>
+            
+        </ul>
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+<div class="panel sidebar-menu">
+
+    <div class="panel-heading">
+        <h3 class="panel-title">Tags</h3>
+    </div>
+
+    <div class="panel-body">
+        <ul class="tag-cloud">
+            
+            
+            <li >
+                <a href="/kuksa-website/tags/appstore"><i class="fas fa-tags"></i> appstore</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/audit"><i class="fas fa-tags"></i> audit</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/authentication"><i class="fas fa-tags"></i> authentication</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/bcx"><i class="fas fa-tags"></i> bcx</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/can"><i class="fas fa-tags"></i> can</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/databroker"><i class="fas fa-tags"></i> databroker</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/dbc"><i class="fas fa-tags"></i> dbc</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/demo"><i class="fas fa-tags"></i> demo</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/ece18"><i class="fas fa-tags"></i> ece18</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/ecf18"><i class="fas fa-tags"></i> ecf18</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/eclipse-kuksa"><i class="fas fa-tags"></i> eclipse kuksa</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/eclipse-kuksa-@-eclipsecon19"><i class="fas fa-tags"></i> eclipse kuksa @ eclipsecon19</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/feeder"><i class="fas fa-tags"></i> feeder</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/fh-dortmund"><i class="fas fa-tags"></i> fh-dortmund</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/gateway"><i class="fas fa-tags"></i> gateway</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/implementation"><i class="fas fa-tags"></i> implementation</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/iot"><i class="fas fa-tags"></i> iot</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/j1939"><i class="fas fa-tags"></i> j1939</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/ko%c3%a7sistem"><i class="fas fa-tags"></i> koçsistem</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/kuksa.val"><i class="fas fa-tags"></i> kuksa.val</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/magazine"><i class="fas fa-tags"></i> magazine</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/netas"><i class="fas fa-tags"></i> netas</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/neta%c5%9f"><i class="fas fa-tags"></i> netaş</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/obd"><i class="fas fa-tags"></i> obd</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/open-hardware"><i class="fas fa-tags"></i> open hardware</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/otokar"><i class="fas fa-tags"></i> otokar</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/oulanka"><i class="fas fa-tags"></i> oulanka</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/rover"><i class="fas fa-tags"></i> rover</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/s-core"><i class="fas fa-tags"></i> s-core</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/safety"><i class="fas fa-tags"></i> safety</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/scr"><i class="fas fa-tags"></i> scr</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/sdv"><i class="fas fa-tags"></i> sdv</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/security"><i class="fas fa-tags"></i> security</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/sumo"><i class="fas fa-tags"></i> sumo</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/taskit"><i class="fas fa-tags"></i> taskit</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/vr"><i class="fas fa-tags"></i> vr</a>
+            </li>
+            
+            <li >
+                <a href="/kuksa-website/tags/vss"><i class="fas fa-tags"></i> vss</a>
+            </li>
+            
+        </ul>
+    </div>
+
+</div>
+
+
+
+
+
+
+                        
+
+                    </div>
+                    
+
+                    
+
+                </div>
+                
+
+            </div>
+            
+        </div>
+        
+
+        <footer id="footer">
+    <div class="container">
+
+        
+
+        <div class="col-md-4 col-sm-6">
+
+            
+
+        </div>
+        
+
+        
+
+    </div>
+    
+</footer>
+
+
+
+
+
+
+
+<div id="copyright">
+    <div class="container">
+        <div class="col-md-12">
+            
+            <p class="pull-left">Copyright © 2018-2026 The Eclipse Foundation. All Rights Reserved.</p>
+            
+            <p class="pull-right">
+              Template by <a href="https://bootstrapious.com/universal-business-e-commerce-template">Bootstrapious</a>.
+              
+
+              Ported to Hugo by <a href="https://github.com/devcows/hugo-universal-theme">DevCows</a>.
+            </p>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+    </div>
+    
+
+    
+<script src="//code.jquery.com/jquery-3.1.1.min.js" integrity="sha256-hVVnYaiADRTO2PzUGmuLJr8BLUSjGIZsDYGmIJLv2b8=" crossorigin="anonymous"></script>
+<script src="//maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa" crossorigin="anonymous"></script>
+
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery-cookie/1.4.1/jquery.cookie.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0/jquery.counterup.min.js"></script>
+<script src="//cdnjs.cloudflare.com/ajax/libs/jquery-parallax/1.1.3/jquery-parallax.js"></script>
+
+
+<script src="/kuksa-website/js/front.js"></script>
+
+
+<script src="/kuksa-website/js/owl.carousel.min.js"></script>
+
+
+
+  </body>
+</html>

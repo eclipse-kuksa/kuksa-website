@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Databroker on Eclipse KUKSA</title>
+    <link>https://eclipse-kuksa.github.io/kuksa-website/tags/databroker/</link>
+    <description>Recent content in Databroker on Eclipse KUKSA</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 06 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://eclipse-kuksa.github.io/kuksa-website/tags/databroker/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Seamless, Safe Signal-to-Service Flow: Integrating Eclipse Kuksa Databroker with Eclipse S-CORE</title>
+      <link>https://eclipse-kuksa.github.io/kuksa-website/blog/2026/11/06/2026-11-06-kuksa_s-core/</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://eclipse-kuksa.github.io/kuksa-website/blog/2026/11/06/2026-11-06-kuksa_s-core/</guid>
+      <description>&lt;p&gt;We are happy to share an important milestone in the Eclipse Software-Defined Vehicle (SDV) ecosystem: the integration of the &lt;strong&gt;Eclipse Kuksa Databroker&lt;/strong&gt; with &lt;strong&gt;Eclipse S-CORE&lt;/strong&gt;. The implementation has been done by members of the recently founded &lt;a href=&#34;https://eclipsesdv.org/news/new-sig-bharat-samanvaya-for-sdv/&#34;&gt;Bharat Samanvaya SIG&lt;/a&gt; in India.&lt;/p&gt;&#xA;&lt;p&gt;By connecting these two open-source building blocks, we are taking a concrete step toward a standardized, modular, and safety-aware signal-to-service architecture in modern vehicles.&lt;/p&gt;&#xA;&lt;h2 id=&#34;bridging-two-sdv-worlds&#34;&gt;Bridging Two SDV Worlds&lt;/h2&gt;&#xA;&lt;p&gt;To connect the vehicle&amp;rsquo;s core runtime environment with higher-level vehicle services, we have developed a dedicated &lt;strong&gt;Kuksa provider&lt;/strong&gt; that interfaces directly with Eclipse S-CORE’s &lt;code&gt;mw::com&lt;/code&gt; communication layer.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

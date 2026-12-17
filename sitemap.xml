@@ -8,13 +8,37 @@
     <loc>https://eclipse-kuksa.github.io/kuksa-website/publications/</loc>
     <lastmod>2026-12-16T09:46:31+02:00</lastmod>
   </url><url>
-    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/audit/</loc>
-    <lastmod>2024-05-21T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://eclipse-kuksa.github.io/kuksa-website/blog/</loc>
-    <lastmod>2024-05-21T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://eclipse-kuksa.github.io/kuksa-website/categories/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/databroker/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/s-core/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/safety/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/sdv/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/blog/2026/11/06/2026-11-06-kuksa_s-core/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/categories/use-cases/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/vss/</loc>
+    <lastmod>2026-11-06T00:00:00+00:00</lastmod>
+  </url><url>
+    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/audit/</loc>
     <lastmod>2024-05-21T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://eclipse-kuksa.github.io/kuksa-website/categories/implementation/</loc>
@@ -29,22 +53,13 @@
     <loc>https://eclipse-kuksa.github.io/kuksa-website/blog/2024/05/21/2024-05-21-audit/</loc>
     <lastmod>2024-05-21T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/</loc>
-    <lastmod>2024-05-21T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/bcx/</loc>
     <lastmod>2024-05-08T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://eclipse-kuksa.github.io/kuksa-website/blog/2024/05/08/2024-05-08-mixedrealitybcx/</loc>
     <lastmod>2024-05-08T00:00:00+00:00</lastmod>
   </url><url>
-    <loc>https://eclipse-kuksa.github.io/kuksa-website/categories/use-cases/</loc>
-    <lastmod>2024-05-08T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/vr/</loc>
-    <lastmod>2024-05-08T00:00:00+00:00</lastmod>
-  </url><url>
-    <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/vss/</loc>
     <lastmod>2024-05-08T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://eclipse-kuksa.github.io/kuksa-website/tags/can/</loc>
